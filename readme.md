@@ -1,0 +1,1 @@
+# Nesse projeto eu começei a aprender do zero como utilizar OpenGL C++ até conseguir criar um ray tracer de buracos negros com física relativística real, simulando o Sagittarius A* (o buraco negro supermassivo do centro da Via Láctea)

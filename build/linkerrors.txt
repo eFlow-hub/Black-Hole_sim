@@ -1,0 +1,8 @@
+================================================================================
+Linker Errors
+Generated: 2026-05-23T00:19:05.805Z
+Total Errors: 1
+================================================================================
+
+[LNK1168] (MSVC)
+não foi possível abrir C:\Users\PC\Downloads\BlackHole-sim\Black-Hole_sim\build\Debug\buraco_negro.exe para escrita [C:\Users\PC\Downloads\BlackHole-sim\Black-Hole_sim\build\buraco_negro.vcxproj]

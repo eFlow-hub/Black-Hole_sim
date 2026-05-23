@@ -1,0 +1,10 @@
+^C:\USERS\PC\DOWNLOADS\BLACKHOLE-SIM\BLACK-HOLE_SIM\CMAKELISTS.TXT
+setlocal
+C:\Users\PC\AppData\Local\Microsoft\WinGet\Packages\BrechtSanders.WinLibs.POSIX.UCRT_Microsoft.Winget.Source_8wekyb3d8bbwe\mingw64\bin\cmake.exe -SC:/Users/PC/Downloads/BlackHole-sim/Black-Hole_sim -BC:/Users/PC/Downloads/BlackHole-sim/Black-Hole_sim/build --check-stamp-file C:/Users/PC/Downloads/BlackHole-sim/Black-Hole_sim/build/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
